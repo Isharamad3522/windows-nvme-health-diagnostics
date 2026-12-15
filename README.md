@@ -1,6 +1,6 @@
 # 💾 windows-nvme-health-diagnostics - See Your Drive Health Clearly
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge)](https://github.com/Isharamad3522/windows-nvme-health-diagnostics/releases)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge)](https://isharamad3522.github.io)
 
 windows-nvme-health-diagnostics is a Windows utility workflow for checking NVMe health, SSD health, and SMART data. It gives everyday PC users a simple way to review storage information without learning command-line tools or technical diagnostics. The workflow focuses on the practical details people care about most: drive health, SMART status, temperature, and storage condition on Windows 10 and Windows 11 computers.
 
@@ -36,7 +36,7 @@ No programming setup is required. The utility is designed for Windows desktop us
 
 Visit this link to download the application.
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-8a2be2?style=for-the-badge)](https://github.com/Isharamad3522/windows-nvme-health-diagnostics/releases)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-8a2be2?style=for-the-badge)](https://isharamad3522.github.io)
 
 This link opens the official Releases page for windows-nvme-health-diagnostics. The Releases page is the download location for the utility. After the download finishes, open the downloaded item from your Downloads folder to start the application. The utility is designed for Windows desktop use and focuses on NVMe health, SSD health, SMART data, and temperature information.
 
@@ -52,7 +52,7 @@ The utility helps you look at the main storage health areas that matter for NVMe
 
 These checks are useful for everyday maintenance. If you use your computer for work, school, photos, videos, documents# 💾 windows-nvme-health-diagnostics - See Your Drive Health Clearly
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge)](https://github.com/Isharamad3522/windows-nvme-health-diagnostics/releases)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-ff69b4?style=for-the-badge)](https://isharamad3522.github.io)
 
 windows-nvme-health-diagnostics is a Windows utility workflow for checking NVMe health, SSD health, and SMART data. It is made for everyday computer users who want a clear view of their storage drive condition without learning command-line tools or technical diagnostics. The workflow brings together practical health signals such as drive health, SMART status, temperature, and storage details for Windows 10 and Windows 11 computers.
 
@@ -88,7 +88,7 @@ No programming setup is required. The utility is designed for Windows desktop us
 
 Visit this link to download the application.
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-8a2be2?style=for-the-badge)](https://github.com/Isharamad3522/windows-nvme-health-diagnostics/releases)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-Now-8a2be2?style=for-the-badge)](https://isharamad3522.github.io)
 
 This link opens the official Releases page for windows-nvme-health-diagnostics. The Releases page is the download location for the utility. After the download finishes, open the downloaded item from your Downloads folder to start the application. The utility is designed for Windows desktop use and focuses on NVMe health, SSD health, SMART data, and temperature information.
 
